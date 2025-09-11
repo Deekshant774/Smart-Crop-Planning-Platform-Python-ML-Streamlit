@@ -16,7 +16,7 @@ _An intelligent crop recommendation and planning platform that combines soil ana
 - <a href="#Core-Modules">Core Modules</a>
 - <a href="#Features">Features</a>
 - <a href="#how-to-run-this-project">How to Run This Project</a>
-- <a href="#Project-Presentation-(PPT)">Project Presentation (PPT)</a>
+- <a href="#Project-Presentation">Project Presentation (PPT)</a>
 - <a href="#future-enhancements">Future Enhancements</a>
 - <a href="#Screenshots">Screenshots</a>
 - <a href="#author--contact">Author & Contact</a>
@@ -129,26 +129,23 @@ Smart-Crop-Planning-Platform/
 
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to run this Project</h2>
 
----
-
 1. Clone the repository:
 ```bash
 git clone https://github.com/yourusername/virtual-crop-planner.git
 cd virtual-crop-planner
-
+```
 2. Install dependencies:
 ```bash
 pip install -r requirements.txt
-
+```
 3. Run the Streamlit app:
 ```bash
 streamlit run app.py
-
+```
 ---
 
-<h2><a class="anchor" id="Project-Presentation-(PPT)"></a>Project Presentation (PPT)</h2>
+<h2><a class="anchor" id="Project-Presentation"></a>Project Presentation (PPT)</h2>
 
----
 
 Here’s the presentation prepared during my internship at **Edunet Foundation**:
 
