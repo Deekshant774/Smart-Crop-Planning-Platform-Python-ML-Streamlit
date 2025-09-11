@@ -169,11 +169,10 @@ Here’s the presentation prepared during my internship at **Edunet Foundation**
 
 ---
 
-Smart-Crop-Planning-Platform/Images/Screenshot 2025-09-11 004557.png
-Smart-Crop-Planning-Platform/Images/Screenshot 2025-09-11 004615.png
-Smart-Crop-Planning-Platform/Images/Screenshot 2025-09-11 004635.png
-Smart-Crop-Planning-Platform/Images/Screenshot 2025-09-11 004700.png
-
+![Screenshot 1](Images/Screenshot%202025-09-11%20004557.png)  
+![Screenshot 2](Images/Screenshot%202025-09-11%20004615.png)  
+![Screenshot 3](Images/Screenshot%202025-09-11%20004635.png)  
+![Screenshot 4](Images/Screenshot%202025-09-11%20004700.png)
 ---
 
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
