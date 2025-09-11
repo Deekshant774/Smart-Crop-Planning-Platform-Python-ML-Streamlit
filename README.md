@@ -145,11 +145,13 @@ streamlit run app.py
 ---
 
 <h2><a class="anchor" id="Project-Presentation"></a>Project Presentation (PPT)</h2>
+---
 
+<p>Click the link to view the presentation in your browser:</p>
+<a href="https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/C:\Users\deeks\Downloads\-Virtual-Crop-Planner-That-Explains-Its-Logic-CF20--main\Smart-Crop-Planning-Platform\Presentation(PPT).pdf" target="_blank" rel="noopener noreferrer">
+  View / Download Presentation (PDF)
+</a>
 
-Here’s the presentation prepared during my internship at **Edunet Foundation**:
-
-👉 [View Project Presentation (PDF)](Smart-Crop-Planning-Platform/Presentation(PPT).pdf)
 ---
 
 <h2><a class="anchor" id="future-enhancements"></a>Future Enhancement</h2>
