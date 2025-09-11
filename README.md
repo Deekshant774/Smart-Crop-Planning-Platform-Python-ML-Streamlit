@@ -149,7 +149,7 @@ streamlit run app.py
 
 Here’s the presentation prepared during my internship at **Edunet Foundation**:  
 
-👉 [View Project Presentation (PDF)](https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/Presentation(PPT).pdf)
+👉 [View Project Presentation (PDF)](Presentation(PPT).pdf)
 
 ---
 
