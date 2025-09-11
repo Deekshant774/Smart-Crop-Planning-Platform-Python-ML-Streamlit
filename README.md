@@ -149,9 +149,7 @@ streamlit run app.py
 
 Here’s the presentation prepared during my internship at **Edunet Foundation**:
 
-(Smart-Crop-Planning-Platform/Presentation(PPT).pdf)
-
-👉 Click the image or link to open the full PDF.
+(Presentation(PPT).pdf)
 
 ---
 
@@ -180,7 +178,7 @@ Smart-Crop-Planning-Platform/Images/Screenshot 2025-09-11 004700.png
 
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
 
-* DEEKSHANT RAHANGDALE *
+ **DEEKSHANT RAHANGDALE**
 
 📧 Email: deekshantrahangdale07@gmail.com
 🔗 [LinkedIn](https://www.linkedin.com/in/deekshant-rahangdale-563015256/)  
