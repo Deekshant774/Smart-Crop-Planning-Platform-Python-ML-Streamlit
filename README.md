@@ -149,8 +149,7 @@ streamlit run app.py
 
 Here’s the presentation prepared during my internship at **Edunet Foundation**:
 
-(Presentation(PPT).pdf)
-
+👉 [View Project Presentation (PDF)](https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/Presentation(PPT).pdf)
 ---
 
 <h2><a class="anchor" id="future-enhancements"></a>Future Enhancement</h2>
