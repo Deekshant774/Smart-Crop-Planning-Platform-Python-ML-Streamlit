@@ -148,7 +148,7 @@ streamlit run app.py
 ---
 
 <p>Click the link to view the presentation in your browser:</p>
-<a href="https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/C:\Users\deeks\Downloads\-Virtual-Crop-Planner-That-Explains-Its-Logic-CF20--main\Smart-Crop-Planning-Platform\Presentation(PPT).pdf" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/Presentation(PPT).pdf" target="_blank" rel="noopener noreferrer">
   View / Download Presentation (PDF)
 </a>
 
