@@ -147,10 +147,9 @@ streamlit run app.py
 <h2><a class="anchor" id="Project-Presentation"></a>Project Presentation (PPT)</h2>
 ---
 
-<p>Click the link to view the presentation in your browser:</p>
-<a href="https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/Presentation(PPT).pdf" target="_blank" rel="noopener noreferrer">
-  View / Download Presentation (PDF)
-</a>
+Here’s the presentation prepared during my internship at **Edunet Foundation**:  
+
+👉 [View Project Presentation (PDF)](https://github.com/Deekshant774/Smart-Crop-Planning-Platform/blob/main/Presentation(PPT).pdf)
 
 ---
 
