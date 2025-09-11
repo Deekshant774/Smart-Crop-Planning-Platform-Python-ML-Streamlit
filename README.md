@@ -157,11 +157,11 @@ Here’s the presentation prepared during my internship at **Edunet Foundation**
 
 ---
 
--Integration with live weather APIs
--Real-time market data fetching
--Support for regional languages
--Mobile-first optimized version
--Advanced ML models (XGBoost, LightGBM)
+- **Integration with live weather APIs** – Fetch real-time weather (temperature, rainfall, wind) for accurate predictions.  
+- **Real-time market data fetching** – Link with APIs for up-to-date crop prices and demand trends.  
+- **Support for regional languages** – Provide multilingual UI for wider farmer adoption.  
+- **Mobile-first optimized version** – Redesign layout for mobile devices and progressive web app use.  
+- **Advanced ML models (XGBoost, LightGBM)** – Improve accuracy with modern ensemble learning methods.  
 
 ---
 
